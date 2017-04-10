@@ -12,4 +12,4 @@ Share your requirement(user case) in the requirement section, and propose your s
 
 * [[Optional Attribute Prefix]]
 * [[Numberic Date value formatting interpolation]]
-* [[https://github.com/lulalala/rails_error_api_redesign/wiki/Object-to-represent-individual-error]]
+* [[Object to represent individual error]]
