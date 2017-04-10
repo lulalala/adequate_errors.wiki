@@ -1,5 +1,3 @@
-# Rails Error API Redesign Initiative
-
 Let's make a more OO, more flexible errors object!
 
 Rails' errors object is simple and easy to use. However as requirement gets more complex, its design can no longer match our needs. Recent addition of the details hash solved some issue, but it feels like a tacked on solution.
