@@ -4,7 +4,7 @@ Rails' errors object is simple and easy to use. However as requirement gets more
 
 Here we invite you to add inconveniences you faced, and give suggestions as to how to design an API that can solve your problem, design considerations and so on. Maybe after enough suggestions, we can actually start implementing a new errors system.
 
-Share your requirement(user case) in the requirement section, and propose your solutions in the solutions section.
+Add your requirements or user case below, and propose your solutions.
 
 ## Requirement
 
