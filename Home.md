@@ -4,6 +4,8 @@ Here we invite you to add inconveniences you faced, and give suggestions as to h
 
 Add your requirements or user case below, and propose your solutions.
 
+## Use Case
+
 ## Requirement
 
 * [[Optional Attribute Prefix]]
