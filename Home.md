@@ -4,6 +4,8 @@ Here we invite you to add inconveniences you faced, and give suggestions as to h
 
 Add your requirements or user case below, and propose your solutions.
 
+Currently there is no recommended format, so just edit/add pages however you like it.
+
 ## Use Case
 
 ## Requirement
