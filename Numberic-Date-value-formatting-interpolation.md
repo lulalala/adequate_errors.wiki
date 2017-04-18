@@ -21,3 +21,23 @@ render json: {
 ```
 
 It would be nice if we can simplify writing the formatting code somehow.
+
+## Possible Solution 1
+
+Instead of passing numbers, pass an object instead.
+
+`errors.add(:foo, :bar, date: Format.new(date))`
+
+The object can provide two methods, one for formatting, another as raw value:
+
+```
+class Format
+  def formatted
+    @value.strftime("%D")
+  end
+
+  def raw
+    @value
+  end
+end
+```
