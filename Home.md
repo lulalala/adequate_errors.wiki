@@ -8,12 +8,12 @@ Currently there is no recommended format, so just edit/add pages however you lik
 
 ## Use Case
 
-(Add as an issue)
+(Please add as an issue)
 
 ## Requirement
 
 * [[Optional Attribute Prefix]]
-* [[Numberic Date value formatting interpolation]]
+* [[Numeric value formatting interpolation]]
 * [[Object to represent individual error]]
 
 ## API Design
